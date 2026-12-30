@@ -1,0 +1,71 @@
+DORA / Dory 2.0 bridge v14 - cleaned transcript of the resumed epoch-1 run
+==========================================================================
+This is a curated transcript of the saved Kaggle output log for the second
+(completion) leg of epoch 1. Repetitive progress bars, duplicate worker
+output, library warnings and account-identifying paths were removed. It is
+not the raw log file.
+
+[VRAM CLEAN] no stale v14 worker processes found
+[RESUME] <input>/stitched_bridge_v14_fresh_overnight | 335 updates already done
+[VRAM PREFLIGHT rank 0] 14.46 GiB free / 14.56 GiB total
+========================================================================================
+v14 RESUME [self+loop+neurons+expert+lora+head] | nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 | loops 4 | GPUs 2
+epochs=1 | seq_cap=384 | GDP_CHUNK=4 |
+Adapter weights are resumed; the optimizer starts fresh.
+========================================================================================
+[1/4] Loading model ...
+      CPU checkpoint shard 1/2 loaded
+      CPU checkpoint shard 2/2 loaded
+      transferring the single CPU FP16 model copy to GPU ...
+      VRAM after model load: 6.78 GiB free / 14.56 GiB
+      sample: 'The capital of France is Paris.' | 0.71 s/token
+[2/4] Data and base-model solutions ...
+[DATA] openai/gsm8k (main/train): 7473 rows
+      reusing v14 solutions found in /kaggle/working/stitched_bridge_v14_resumed/solutions_loops4.json
+      reusing 379/379 saved solutions
+      GSM8K: 600 gold-rationale + 379 verified self-distilled
+[DATA] allenai/ai2_arc (ARC-Challenge/train): 1119 rows
+[DATA] allenai/ai2_arc (ARC-Challenge/validation): 299 rows
+[DATA] Rowan/hellaswag (None/train): 39905 rows
+[DATA] allenai/winogrande (winogrande_xl/train): 40398 rows
+[DATA] cais/mmlu (all/auxiliary_train): 99842 rows
+[DATA] cais/mmlu (all/validation): 1531 rows
+      54 rows exceeded the cap (answer cut to a prefix, or row dropped)
+      train 3378 examples | sequence cap 384 | tokens 624,306 -> 620,471 | caching base targets
+[3/4] Training bridges ...
+      bridges before layers [14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37] | neuron gains in 10 MLPs | adapters on 24 looped layers | 20.6M trainable params
+      measuring the base model on validation ...
+      Base model
+        arc         91.3% ( +0.0) | fixed   0 broke   0 | n=299
+        hellaswag   78.8% ( +0.0) | fixed   0 broke   0 | n=400
+        winogrande  83.8% ( +0.0) | fixed   0 broke   0 | n=400
+        mmlu        67.8% ( +0.0) | fixed   0 broke   0 | n=400
+        gsm8k       94.8% ( +0.0) | fixed   0 broke   0 | n=96
+        AVERAGE     83.3% ( +0.0)
+      VRAM before training: 6.65 GiB free / 14.56 GiB total
+      bridge calls in one forward: 131
+      resuming at update 336/423 (88 left)
+      peak GPU memory 10.68 GiB
+      epoch 1 update 336/423 | loss 0.8343 | ~139 min left
+      epoch 1 update 340/423 | loss 0.7659 | ~115 min left
+      epoch 1 update 350/423 | loss 0.7085 | ~98 min left
+      epoch 1 update 360/423 | loss 0.6904 | ~88 min left
+      epoch 1 update 370/423 | loss 0.7282 | ~73 min left
+      epoch 1 update 380/423 | loss 0.7279 | ~59 min left
+      epoch 1 update 390/423 | loss 0.7585 | ~46 min left
+      epoch 1 update 400/423 | loss 0.7667 | ~31 min left
+      epoch 1 update 410/423 | loss 0.7738 | ~18 min left
+      epoch 1 update 420/423 | loss 0.7998 | ~4 min left
+      [CHECKPOINT] adapter weights saved every 5 updates (last at 423/423)
+[4/4] Evaluating epoch 1 ...
+      Epoch 1
+        arc         90.6% ( -0.7) | fixed   1 broke   3 | n=299
+        hellaswag   85.0% ( +6.2) | fixed  35 broke  10 | n=400
+        winogrande  88.0% ( +4.2) | fixed  20 broke   3 | n=400
+        mmlu        68.0% ( +0.3) | fixed  11 broke  10 | n=400
+        gsm8k       95.8% ( +1.0) | fixed   2 broke   1 | n=96
+        AVERAGE     85.5% ( +2.2)
+        math drift 0.91% of tokens (n=91 solutions)
+      BEST - epoch 1 saved as bridge.pt
+[DONE] trained bridge. Output folder: /kaggle/working/stitched_bridge_v14_resumed
+       Elapsed: 328.4 minutes

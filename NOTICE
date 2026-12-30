@@ -1,0 +1,27 @@
+DORA: Deep On-Recurrence Adapters
+Copyright 2026 DORA contributors
+
+The compact Dory 2.0 inference and bridge-training harness in this repository
+is adapted from NVIDIA NeMo AutoModel's Dory2 implementation:
+
+    Copyright (c) 2026 NVIDIA CORPORATION
+    Licensed under the Apache License, Version 2.0.
+
+Changes made here include: a compact plain-PyTorch rewrite (chunked GDP
+recurrence, KV/GDP state caches, CPU-first FP16 shard loading for T4 GPUs),
+zero-initialized bridge modules injected into the recurrent block, task plus
+teacher-distillation losses, paired validation and promotion gating, and the
+standalone evaluation scripts.
+
+The base model NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 is developed by NVIDIA and
+governed by the OpenMDW License Agreement, version 1.1:
+https://openmdw.ai/license/1-1/
+A copy of that license is included in LICENSE.OpenMDW-1.1.
+
+This repository does not redistribute the base model weights. The trained
+adapter checkpoint in checkpoints/bridge.pt is provided for use with the base
+model consistent with the base model's license.
+
+The benchmark datasets used for training and evaluation remain subject to
+their own licenses and terms. See data/hf_sources.json for the Hugging Face
+repositories and commits used for the reported run.

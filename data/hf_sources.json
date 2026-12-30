@@ -1,0 +1,77 @@
+{
+  "note": "Hugging Face repositories and commits resolved by the reported run (extracted from the Kaggle session cache). The base model is not redistributed here.",
+  "repos": [
+    {
+      "repoId": "allenai/ai2_arc",
+      "repoType": "dataset",
+      "commitHash": "210d026faf9955653af8916fad021475a3f00453",
+      "filePaths": [
+        "ARC-Challenge/train-00000-of-00001.parquet",
+        "README.md",
+        "ARC-Challenge/test-00000-of-00001.parquet",
+        "ARC-Challenge/validation-00000-of-00001.parquet"
+      ]
+    },
+    {
+      "repoId": "Rowan/hellaswag",
+      "repoType": "dataset",
+      "commitHash": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+      "filePaths": [
+        "README.md",
+        "data/test-00000-of-00001.parquet",
+        "data/validation-00000-of-00001.parquet",
+        "data/train-00000-of-00001.parquet"
+      ]
+    },
+    {
+      "repoId": "allenai/winogrande",
+      "repoType": "dataset",
+      "commitHash": "01e74176c63542e6b0bcb004dcdea22d94fb67b5",
+      "filePaths": [
+        "README.md",
+        "winogrande_xl/test-00000-of-00001.parquet",
+        "winogrande_xl/train-00000-of-00001.parquet",
+        "winogrande_xl/validation-00000-of-00001.parquet"
+      ]
+    },
+    {
+      "repoId": "cais/mmlu",
+      "repoType": "dataset",
+      "commitHash": "c30699e8356da336a370243923dbaf21066bb9fe",
+      "filePaths": [
+        "dataset_infos.json",
+        "all/dev-00000-of-00001.parquet",
+        "all/auxiliary_train-00000-of-00001.parquet",
+        "all/test-00000-of-00001.parquet",
+        "all/validation-00000-of-00001.parquet",
+        "README.md"
+      ]
+    },
+    {
+      "repoId": "openai/gsm8k",
+      "repoType": "dataset",
+      "commitHash": "740312add88f781978c0658806c59bc2815b9866",
+      "filePaths": [
+        "README.md",
+        "main/train-00000-of-00001.parquet",
+        "main/test-00000-of-00001.parquet"
+      ]
+    },
+    {
+      "repoId": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "repoType": "model",
+      "commitHash": "9707c00c3ead134b9aa301a8ee568b03607e25a3",
+      "filePaths": [
+        "model.safetensors.index.json",
+        "tokenizer_config.json",
+        "model-00001-of-00002.safetensors",
+        "config.json",
+        "tokenizer.json",
+        "model-00002-of-00002.safetensors",
+        "generation_config.json",
+        "special_tokens_map.json",
+        "chat_template.jinja"
+      ]
+    }
+  ]
+}

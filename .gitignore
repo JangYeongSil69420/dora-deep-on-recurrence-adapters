@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Training outputs and duplicate checkpoints (keep checkpoints/bridge.pt)
+stitched_bridge_v14_*/
+previous_*/
+bridge_epoch*.pt
+bridge_last.pt
+bridge_progress.pt
+train_state_epoch*.pt
+*.zip
+*.tmp
+
+# Kaggle notebook exports and logs
+__notebook__.ipynb
+__output__.json
+__results__.html
+__huggingface_repos__.json
+custom.css
+
+# OS noise
+.DS_Store
+Thumbs.db

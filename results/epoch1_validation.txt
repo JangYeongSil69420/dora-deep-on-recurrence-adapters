@@ -1,0 +1,20 @@
+BEFORE : 
+BASE MODEL:
+arc         91.3% ( +0.0) | fixed   0 broke   0 | n=299
+hellaswag   78.8% ( +0.0) | fixed   0 broke   0 | n=400
+winogrande  83.8% ( +0.0) | fixed   0 broke   0 | n=400
+mmlu        67.8% ( +0.0) | fixed   0 broke   0 | n=400
+gsm8k       94.8% ( +0.0) | fixed   0 broke   0 | n=96
+AVERAGE     83.3% ( +0.0)         
+
+AFTER :        
+BRIDGE :
+Epoch 1
+
+arc         90.6% ( -0.7) | fixed   1 broke   3 | n=299
+hellaswag   85.0% ( +6.2) | fixed  35 broke  10 | n=400
+winogrande  88.0% ( +4.2) | fixed  20 broke   3 | n=400
+mmlu        68.0% ( +0.3) | fixed  11 broke  10 | n=400
+gsm8k       95.8% ( +1.0) | fixed   2 broke   1 | n=96
+AVERAGE     85.5% ( +2.2)
+math drift 0.91% of tokens (n=91 solutions)

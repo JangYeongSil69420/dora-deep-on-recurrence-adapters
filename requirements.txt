@@ -1,0 +1,5 @@
+torch>=2.5
+transformers>=4.48
+safetensors>=0.4
+datasets>=2.19
+huggingface_hub>=0.24

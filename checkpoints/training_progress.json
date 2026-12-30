@@ -1,0 +1,9 @@
+{
+  "epoch": 1,
+  "completed_updates": 423,
+  "total_updates": 423,
+  "mean_loss": 0.7965237281453235,
+  "fresh_start": false,
+  "checkpoint": "bridge_progress.pt",
+  "resumable": false
+}
